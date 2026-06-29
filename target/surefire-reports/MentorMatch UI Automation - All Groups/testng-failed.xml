@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [MentorMatch UI Automation - All Groups]" guice-stage="DEVELOPMENT" verbose="0">
+  <parameter name="baseUrl" value="https://mentormatch-green.netlify.app"/>
+  <listeners>
+    <listener class-name="com.mentormatch.automation.listeners.ScreenshotListener"/>
+  </listeners>
+  <test thread-count="5" name="Smoke Sanity Regression(failed)" verbose="0">
+    <groups>
+      <run>
+        <include name="new"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.mentormatch.automation.tests.DefectTest">
+        <methods>
+          <include name="def006_avgRatingValueNotBlank"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.mentormatch.automation.tests.DefectTest -->
+    </classes>
+  </test> <!-- Smoke Sanity Regression(failed) -->
+</suite> <!-- Failed suite [MentorMatch UI Automation - All Groups] -->

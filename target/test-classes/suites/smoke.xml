@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MentorMatch Smoke Suite" verbose="1" parallel="false">
+    <listeners>
+        <listener class-name="com.mentormatch.automation.listeners.ScreenshotListener"/>
+    </listeners>
+
+    <parameter name="baseUrl" value="https://mentormatch-green.netlify.app"/>
+
+    <test name="Smoke Tests">
+        <groups>
+            <run>
+                <include name="Smoke"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.mentormatch.automation.tests"/>
+        </packages>
+    </test>
+</suite>
